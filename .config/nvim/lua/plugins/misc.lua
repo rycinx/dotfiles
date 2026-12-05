@@ -61,7 +61,5 @@ vim.api.nvim_create_autocmd('BufReadPost', {
     require('mini.pairs').setup()
     require('mini.surround').setup()
     require('mini.splitjoin').setup()
-    require('mini.icons').setup()
-    require('nvim-web-devicons').setup()
   end,
 })

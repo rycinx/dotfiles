@@ -6,6 +6,11 @@ vim.keymap.set('i', '<C-j>', '<Down>', { noremap = true, silent = true, desc = '
 vim.keymap.set('i', '<C-k>', '<Up>', { noremap = true, silent = true, desc = 'Move Up' })
 vim.keymap.set('i', '<C-l>', '<Right>', { noremap = true, silent = true, desc = 'Move Right' })
 
+vim.keymap.set('n', '<Esc>', '<CMD>nohlsearch<CR>', { desc = 'Clear Search Highlight' })
+vim.keymap.set('n', '<Leader>th', function()
+  vim.lsp.inlay_hint.enable(not vim.lsp.inlay_hint.is_enabled())
+end, { desc = 'Toggle Inlay Hint' })
+
 vim.keymap.set('n', '<Leader>ff', function()
   Snacks.picker.smart()
 end, { desc = 'Find Files' })

@@ -1,4 +1,6 @@
 require 'plugins.ui'
-require 'plugins.lsp'
+require 'plugins.snacks'
+require 'plugins.oil'
+require 'plugins.mason'
 require 'plugins.cmp'
 require 'plugins.misc'
