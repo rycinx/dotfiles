@@ -43,6 +43,7 @@ PACMAN_PKGS=(
   helium-browser-bin
   # music and video
   mpv
+  yt-dlp
   go-musicfox-git
   # desktop environment
   hyprland

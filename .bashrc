@@ -29,6 +29,10 @@ fi
 [[ -x $(command -v nvim) ]] && alias vi='nvim'
 [[ -x $(command -v zoxide) ]] && alias zz='z ..'
 
+mf() {
+    zmx a music "musicfox" 2>/dev/null || musicfox
+}
+
 [[ -f /usr/share/bash-completion/bash_completion ]] &&
 	. /usr/share/bash-completion/bash_completion
 
