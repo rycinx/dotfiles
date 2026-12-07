@@ -7,6 +7,7 @@ local function ensure_installed(pkg_names)
     end
   end
 end
+
 vim.pack.add {
   'https://github.com/mason-org/mason.nvim',
   'https://github.com/neovim/nvim-lspconfig',

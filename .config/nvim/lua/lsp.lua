@@ -23,7 +23,7 @@ local lsp_list = {
   'lua_ls',
   'pyrefly',
   'tinymist',
-  'zls',
+  'zigscient',
 }
 
 for _, lsp in ipairs(lsp_list) do
