@@ -13,6 +13,7 @@ PACMAN_PKGS=(
   alsa-ucm-conf
   alsa-firmware
   bluez
+  bluez-utils
   pipewire
   pipewire-pulse
   pipewire-alsa
