@@ -22,7 +22,7 @@ routing {
 
     # 自定义规则
     domain(geosite: github) && dport(22) -> direct
-    domain(geosite: openai) -> ai
+    domain(geosite: openai) -> sub_ai
     domain(geosite:category-porn) -> block
 
     # ── 按 IP 直连 ──
@@ -36,5 +36,5 @@ routing {
     # ── UDP 全部直连(保持原行为; 若想让 dae 直接代理 UDP 可删掉这行) ──
     l4proto(udp) -> direct
 
-    fallback: proxy
+    fallback: sub
 }
