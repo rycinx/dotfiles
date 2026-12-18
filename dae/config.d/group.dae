@@ -1,10 +1,13 @@
 group {
-    proxy {
-        filter: subtag(owo) && !name(keyword: '剩余') && !name(keyword: '到期')
+    sub {
+        filter: subtag(lxy) && !name(keyword: '剩余') && !name(keyword: '到期')
         policy: min_moving_avg
     }
-    ai {
-        filter: subtag(owo) && name(keyword: '日本')
+    sub_ai {
+        filter: subtag(lxy) && name(keyword: '日本')
         policy: min_moving_avg
+    }
+    in {
+        fixed(0)
     }
 }

@@ -2,6 +2,7 @@ routing {
     # ── 基础设施直连(避免回环) ──
     pname(systemd-networkd, NetworkManager) -> must_direct
     pname(containerd, dockerd) -> must_direct
+    pname(mihomo) -> must_direct
 
     # ── DNS ──
     l4proto(udp, tcp) && dport(53) -> direct
@@ -22,7 +23,7 @@ routing {
 
     # 自定义规则
     domain(geosite: github) && dport(22) -> direct
-    domain(geosite: openai) -> ai
+    # domain(geosite: openai) -> ai
     domain(geosite:category-porn) -> block
 
     # ── 按 IP 直连 ──

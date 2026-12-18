@@ -6,7 +6,7 @@ global {
 
     wan_interface: auto
 
-    dial_mode: domain+
+    dial_mode: domain++
     allow_insecure: false
     auto_config_kernel_parameter: true
 
