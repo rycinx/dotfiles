@@ -8,7 +8,7 @@ hl.bind(Mod .. " + Space", hl.dsp.exec_cmd(ipc .. "panel-toggle launcher"))
 hl.bind(Mod .. " + c", hl.dsp.exec_cmd(ipc .. "panel-toggle clipboard"))
 
 hl.bind(Mod .. " + q", hl.dsp.window.close())
-hl.bind(Mod .. " + t", hl.dsp.window.float())
+hl.bind(Mod .. " + v", hl.dsp.window.float())
 
 -- Scrolling Layout
 hl.bind(Mod .. " + r", hl.dsp.layout("colresize +conf"))

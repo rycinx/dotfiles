@@ -9,6 +9,7 @@ PACMAN_PKGS=(
   # bootloader
   efibootmgr
   # firmwares and services
+  udiskie
   sof-firmware
   alsa-ucm-conf
   alsa-firmware
@@ -59,6 +60,7 @@ PACMAN_PKGS=(
   foot
   # editor
   neovim
+  winc
   # input method
   fcitx5-im
   fcitx5-rime

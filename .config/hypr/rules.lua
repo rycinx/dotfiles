@@ -30,3 +30,14 @@ hl.window_rule({
 	float = true,
 	size = { 1080, 920 },
 })
+
+-- QQ
+hl.window_rule({
+	name = "float qq chat history",
+	match = {
+		class = "QQ",
+		title = "(.*聊天记录$|图片查看器)",
+	},
+	float = true,
+	size = { "monitor_w * 0.5", "monitor_h * 0.7" },
+})
